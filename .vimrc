@@ -68,9 +68,12 @@ Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 Plug 'leafgarland/typescript-vim'
 Plug 'gosukiwi/vim-atom-dark'
+Plug 'NLKNguyen/papercolor-theme'
 
 " List ends here. Plugins become visible to Vim after this call.
 call plug#end()
 
 " Commands launched at Vim startup
 autocmd VimEnter * color atom-dark-256
+"set background=light
+"colorscheme papercolor
