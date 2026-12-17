@@ -1,0 +1,9 @@
+# Secrets and machine-specific config
+*.local
+
+*.bak*
+.DS_Store
+
+# Downloaded / compiled by nvim
+.config/nvim/spell/*.spl
+.config/nvim/spell/*.sug
